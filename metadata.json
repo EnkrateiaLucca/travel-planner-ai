@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Travel Planner",
+  "description": "An intelligent travel planner that generates detailed itineraries based on your travel ideas and visualizes the locations on an interactive map. Powered by Gemini for smart planning and Google Maps for visualization.",
+  "requestFramePermissions": []
+}
